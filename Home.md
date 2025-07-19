@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](/[Proyecto.md](https://github.com/Perceval840/Perceval840/wiki/Proyecto))
+[Explicación del proyecto](./Proyecto)
